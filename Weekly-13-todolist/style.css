@@ -1,0 +1,136 @@
+body {
+  background-image: linear-gradient( rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6) ), url('city.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+	position: fixed;
+	overflow: auto !important;
+}
+h1 {
+	font-family: 'Open Sans', sans-serif;
+	color: #FFFFFF;
+	width: 100vw;
+	text-align: center;
+	font-size: 3vw;
+}
+#placehold {
+	width: 50%;
+}
+.write {
+	color: #FFFFFF;
+	width: 80vw;
+	margin-left: 10vw;
+	height: 6vh;
+	font-size: 5vh;
+	font-family: 'Open Sans', sans-serif;
+	background: none;
+	border-style: solid;
+	border-color: #FFFFFF;
+	border-radius: 12px;
+	padding: 10px;
+}
+.submit {
+	font-family: 'Open Sans', sans-serif;
+	width: 11vw;
+	height: 6vh;
+	margin-left: 10vw;
+	padding-bottom: 20px;
+	border-radius: 15px;
+	background: none;
+	border-style: solid;
+	border-color: #FFFFFF;
+	font-size: 4vh;
+	color: #FFFFFF;
+}
+#bigbogs {
+	margin-left: 10vw;
+	width: 80vw;
+	font-size: 6vh;
+	border-style: solid;
+	font-family: 'Open Sans', sans-serif;
+	color: #FFFFFF;
+	border-color: #FFFFFF;
+	border-radius: 12px;
+	overflow-y: auto !important;
+	max-height: 57vh;
+	padding: 10px;
+}
+#delete {
+	font-family: 'Open Sans', sans-serif;
+	width: 40vw;
+	height: 6vh;
+	margin-left: 1vw;
+	border-radius: 15px;
+	background: none;
+	border-style: solid;
+	border-color: #FFFFFF;
+	font-size: 4vh;
+	color: #FFFFFF;
+}
+#delButton {
+	font-family: 'Open Sans', sans-serif;
+	padding-bottom: 20px;
+	width: 11vw;
+	height: 6vh;
+	margin-left: 1vw;
+	border-radius: 15px;
+	background: none;
+	border-style: solid;
+	border-color: #FFFFFF;
+	font-size: 4vh;
+	color: #FFFFFF;
+}
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #FFFFFF;
+}
+::-webkit-scrollbar-thumb {
+  background: #A3A3A3;
+}
+@media screen and (max-width: 800px) {
+  h1 {
+    font-family: 'Open Sans', sans-serif;
+		color: #FFFFFF;
+		width: 100vw;
+		text-align: center;
+		font-size: 10vw;
+  }
+	.write {
+		color: #FFFFFF !important;
+		width: 80vw;
+		margin-left: 10vw;
+		height: 3vh;
+		font-size: 3vh;
+		font-family: 'Open Sans', sans-serif;
+		background: none;
+		border-style: solid;
+		border-color: #FFFFFF;
+		border-radius: 12px;
+	}
+	.submit {
+		width: 25vw;
+		height: 6vh;
+		margin-left: 10vw;
+		border-radius: 15px;
+		background: none;
+		border-style: solid;
+		border-color: #FFFFFF;
+		font-size: 4vh;
+		color: #FFFFFF;
+	}
+	#bigbogs {
+		margin-left: 10vw;
+		width: 80vw;
+		font-size: 6vh;
+		border-style: solid;
+		font-family: 'Open Sans', sans-serif;
+		color: #FFFFFF;
+		border-color: #FFFFFF;
+		border-radius: 12px;
+		overflow-y: auto !important;
+		max-height: 48vh;
+		padding: 10px;
+	}
+}

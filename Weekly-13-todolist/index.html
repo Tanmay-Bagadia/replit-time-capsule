@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+		<link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <title>To Do List</title>
+		<link rel="icon" href="favicon.png"  type="image/png">
+    <link href="style.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <script src="script.js"></script>
+		<h1>To Do List</h1>
+		<div class="input">
+			<input type="text" id="userInput" class="write" placeholder="Write what you want to do..."><br><br>
+			<input type="submit" class="submit" onclick="addThing()" value="Submit">
+			<input type="text" id="delete" class="del" placeholder="Type the index of what you want to delete:">
+			<input type="submit" onclick="del()" value="Delete" id="delButton">
+		</div>
+		<p id="bigbogs"></p>
+		<p id="placehold"></p>
+  </body>
+</html>
