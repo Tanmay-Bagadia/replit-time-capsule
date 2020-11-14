@@ -1,0 +1,8 @@
+body {
+    background-color: rgb(247, 247, 247);
+}
+
+html {
+    max-width: 100%;
+    overflow-x: hidden;
+}
