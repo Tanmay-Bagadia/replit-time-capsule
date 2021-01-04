@@ -1,0 +1,14 @@
+h1 {
+    text-align: center;
+}
+
+li > span {
+    color: red;
+}
+
+.red-color {
+    color: red;
+}
+/* html{
+    background-color: cornflowerblue;
+} */
