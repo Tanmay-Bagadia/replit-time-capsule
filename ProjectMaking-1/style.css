@@ -1,0 +1,64 @@
+.gameBoard {
+  border-style: solid;
+  margin: auto;
+  padding: 5px;
+}
+
+ul,
+h1,
+h2,
+p {
+  margin: auto;
+  
+  text-align: center;
+  padding: 1px;
+}
+
+button {
+  margin: auto;
+  height: 50px;
+  width: 100px;
+}
+
+.tile {
+  vertical-align: top;
+  float: left;
+  background-color: lightblue;
+  border: none;
+  margin: 0;
+}
+
+
+input {
+  display: inline-block;
+  width: 60px;
+  vertical-align: middle;
+  margin: auto;
+  text-align: right;
+  padding-left: 10px  
+  padding: 10px;
+}
+label {
+  display: inline-block;
+  width: 190px;
+  vertical-align: middle;
+ 
+  margin: auto;
+  padding-left: 100px padding: 5px;
+}
+
+.inputField {
+  margin: auto;
+  width: 540px;
+  padding: 5px;
+}
+
+.tile.alive {
+  background-color: white;
+  color: white;
+}
+
+.tile.dead {
+  background-color: black;
+  color: black;
+}

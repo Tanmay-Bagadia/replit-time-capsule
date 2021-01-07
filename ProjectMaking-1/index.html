@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Game of Life</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <html>
+
+
+
+<body>
+  <p>Click on a tile to change its life/death status.<br> Change the parameters and click "set Board", then click "run" to see the game run.</p>
+  
+
+    <ul>
+      <button onclick="start()"> Set Board </button>
+      <button id="runButton" class="button run" onclick="runGame()"> Run </button>
+      <button onclick="pauseGame()"> Pause</button>
+      <button onclick="setRandom()">Set Random</button>
+      <button onclick="setAllDead()"> Clear </button>
+      <button id="wrap" onclick="wrap_or_not()" class="wrap">Board Wraps</button>
+    </ul>
+    <div class="inputField">
+      <label for="widthInput">Number of Tiles Across:</label>
+      <input id="widthInput" type="number" min="0" value=60></input>
+      <label for="timeStep">Time Step (in milliseconds):</label>
+      <input id="timeStep" type="number" min="0" value=100></input>
+      <label for="heightInput">Number of Tiles High:</label>
+      <input id="heightInput" type="number" min="0" value=40></input>
+      <label for="fractionAlive">Fraction Alive at Start:</label>
+      <input id="fractionAlive" type="number" min="0" step="0.01" value=0.1>
+      <label for="tileWidth">Tile Size (in pixels):</label>
+      <input id="tileWidth" type="number" min="0" value=10></input>
+    </div>
+<div id="board" class="gameBoard"></div>
+</body>
+
+
+</html>
+
+    <script src="script.js"></script>
+  </body>
+</html>
