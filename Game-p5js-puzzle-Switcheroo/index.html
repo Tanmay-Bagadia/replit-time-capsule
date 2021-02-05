@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Switcheroo</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="elements.js"></script>
+  <script src="levels.js"></script>
+  <script src="render.js"></script>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@100;400;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="stripebg menu">
+    <h1 class="menu-title">Switcheroo</h1>
+    
+    <div class="menu-bar">
+      <button class="action-btn btn-how"><i class="fas fa-question"></i></button>
+      <button class="action-btn action-big btn-play"><i class="fas fa-play"></i></button>
+      <button class="action-btn btn-levels"><i class="fas fa-sort-numeric-up"></i></button>
+    </div>
+  </div>
+
+  <div class="stripebg howpage hide">
+    <h1 class="menu-title">How to play</h1>
+    <div class="menu-desc">Your goal is to get all the squares <strong>green</strong> with the fewest moves. Click on a square to invert its column and row. Good luck!</div>
+
+    <button class="menu-back"><i class="fas fa-arrow-left"></i></button>
+  </div>
+
+  <div class="stripebg leaderboard hide">
+    <h1 class="menu-title">Leaderboard</h1>
+    <div class="menu-desc">
+      <ol class="leaderboard"></ol>
+    </div>
+
+    <button class="menu-back"><i class="fas fa-arrow-left"></i></button>
+  </div>
+
+  
+  <div class="stripebg win-screen hide">
+    <h1 class="menu-title">You win!</h1>
+    <div class="menu-desc">
+      Congratulations!! You completed <em>all</em> the levels! Make a comment in the post with <em>this</em> screenshot to be on the leaderboard!
+      <h1>Moves: <span class="moves">0</span></h1>
+      <button class="retry-game">Retry</button>
+    </div>
+
+    <button class="menu-back"><i class="fas fa-arrow-left"></i></button>
+  </div>
+
+  <div class="game hide">
+    <div class="gamemeta">
+      <button class="meta-close"><i class="fas fa-minus"></i></button>
+      <div class="meta-content">
+        <div class="game-title">Take the L</div>
+        <div class="game-level">Level: 1</div>
+        <button class="gamebar-btn game-reset"><i class="fas fa-sync-alt"></i></button>
+        <button class="gamebar-btn game-home"><i class="fas fa-home"></i></button>
+      </div>
+    </div>
+    <div class="gameboard-cont">
+      <div class="gameboard">
+        <div class="game-squares"></div>
+        <div class="gameboard-overlay">
+          <div class="game-title">Level Passed!</div>
+          <button class="game-btn game-next-level">Continue <i class="fas fa-angle-double-right"></i></button>
+          <button class="game-btn game-homepage"><i class="fas fa-home"></i> Home</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="transitionrect"></div>
+
+  <script src="ui.js"></script>
+  <script src="leaderboard.js"></script>
+</body>
+</html>
